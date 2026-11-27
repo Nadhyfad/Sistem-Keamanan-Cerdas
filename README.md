@@ -1,12 +1,1 @@
-"# struktur-data_Modul-2" 
-"# struktur-data_Modul-3" 
-"# sturktur-data_modul3" 
-"# struktur-data_Modul-3" 
-"# 103112430052_DinaNadhyfa_Struktur-Data" 
-"# 103112430052_DinaNadhyfa_Struktur-Data" 
-"# 103112430052_DinaNadhyfa_Struktur-Data" 
-"# TUGAS_BESAR-AKA" 
-"# TUGAS_BESAR-AKA" 
-"# TUGAS_BESAR-AKA" 
-"# SmartParking" 
-"# Sistem-Keamanan-Cerdas" 
+SISTEM KEAMANAN CERDAS
